@@ -1,0 +1,15 @@
+{
+  "scope": "x_1925408_csdmgame",
+  "scopeId": "2f93acac67e6a9332aa3ee6783a50704",
+  "name": "CSDM Quest",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}

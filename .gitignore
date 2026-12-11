@@ -1,0 +1,24 @@
+.DS_Store
+.now/
+dist/
+node_modules/
+target/
+*.tsbuildinfo
+.jest_cache
+dist-metadata/
+.aiux-runtime/
+.agents/cache/
+.env
+*.local
+pages/.widget-sandbox/
+pages/.widget-sandbox-bare/
+# Local configuration: instance URL, game domain, auth. Never commit.
+# (Now SDK credentials live in the SDK's own encrypted store, outside this project.)
+.env.*
+!.env.example
+.claude/settings.local.json
+*.log
+
+# Agent skill packs: copied from node_modules by the postinstall script (pnpm install recreates them).
+.agents/
+.claude/skills/
